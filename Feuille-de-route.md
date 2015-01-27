@@ -24,6 +24,7 @@ Obtenir un modèle WebRTC-Conf (https://github.com/ALXRSS/WebRTC-Conf) dans le b
 ## Collaborateurs
 ### Responsable de Nice : 
 * micbuffa
+
 ### Responsable d'Evry : 
 * desiderius77
 
