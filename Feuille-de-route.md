@@ -22,15 +22,15 @@ Obtenir un modèle WebRTC-Conf (https://github.com/ALXRSS/WebRTC-Conf) dans le b
 13. Améliorer l’expérience utilisateur
 
 ## Collaborateurs
-Responsable de Nice : micbuffa
-Responsable d'Evry : desiderius77
+### Responsable de Nice : micbuffa
+### Responsable d'Evry : desiderius77
 
-Etudiants de Nice : 
+### Etudiants de Nice : 
 * BastienMaria
 * donjustino
 * yasminewijdane 
 
-Etudiants d'Evry : 
+### Etudiants d'Evry : 
 * polskataga
 * Emmanuelpetit 
 * ALXRSS
