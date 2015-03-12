@@ -21,7 +21,7 @@ Puis :
 
 Une fois le serveur lancé, la console doit afficher le message suivant :
 
-`listening on https://localhost:3000`
+`running @ http://localhost:3000/`
 
 Le serveur est lancé et prêt à être utilisé.
 
