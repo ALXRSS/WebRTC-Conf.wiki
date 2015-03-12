@@ -20,7 +20,6 @@ Puis sur une autre machine, ouvrez votre navigateur et pointez sur la même URL.
 
 A présent, vous pouvez prendre en main les différentes fonctionnalités offertes par WebRTC-Conf.
 
-* WebRTC-Conf one2many : voir les différentes fonctionnalités
+* WebRTC-Conf one2many : [voir les différentes fonctionnalités](https://github.com/ALXRSS/WebRTC-Conf/wiki/Fonctionnalit%C3%A9s)
 
 * WebRTC-Conf many2many : Pour accéder à une version plus stable, nous vous conseillons de vous orienter vers le Prototype WebRTC ([https://github.com/ALXRSS/WebRTC](https://github.com/ALXRSS/WebRTC)).
-
